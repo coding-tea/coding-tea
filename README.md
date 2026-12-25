@@ -15,6 +15,10 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
+# MrPear
+
+Learning cloud fundamentals to expand my knowledge into an area I am not familiar with
+
 ### About me
 - 🌱 I’m currently learning cloud technologies
 
